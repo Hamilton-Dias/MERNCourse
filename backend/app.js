@@ -49,7 +49,7 @@ app.use((error, req, res, next) => {
 
 mongoose
   .connect(
-    `mongodb+srv://***REMOVED***@cluster0-ntrwp.mongodb.net/mern?retryWrites=true&w=majority`
+    process.env.MONGODB_URI
   )
   .then(() => {
     app.listen(5000);
